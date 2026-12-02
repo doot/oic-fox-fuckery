@@ -26,7 +26,7 @@ jobs:
       - name: Display disk space (after)
         run: df -h
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - name: Display nix store space (before cache restore)
         run: du -hs /nix/*
       - name: Restore and save Nix store
