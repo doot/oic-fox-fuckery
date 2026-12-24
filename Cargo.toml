@@ -13,7 +13,7 @@ default-run = "oic-fox-fuckery-cli"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [workspace.dependencies]
-loco-rs = { version = "1.2.0", default-features = false }
+loco-rs = { version = "1.4.0", default-features = false }
 
 # loco-openapi 0.1.2 (latest published) still hard-pins `loco-rs = "0.16"`.
 # This shim satisfies that requirement while re-exporting the real loco-rs
@@ -23,20 +23,20 @@ loco-rs = { version = "1.2.0", default-features = false }
 loco-rs = { path = "patches/loco-rs-0.16-compat" }
 
 [dependencies]
-loco-rs = { workspace = true , features = ["cli", "cache_inmem"] }
+loco-rs = { workspace = true , features = ["cli", "cache_inmem", "compression-full"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1" }
-tokio = { version = "1.53", default-features = false, features = [
+tokio = { version = "1.55", default-features = false, features = [
   "rt-multi-thread",
 ] }
 async-trait = { version = "0.1.92" }
 axum = { version = "0.8.9" }
-tracing = { version = "0.1.44" }
+tracing = { version = "0.1.45" }
 # tracing-subscriber = { version = "0.3.20", features = ["env-filter", "json"] }
 # regex = { version = "1.12.2" }
-reqwest = { version = "0.13.4", features = ["json", "gzip", "brotli", "zstd", "deflate", "rustls", "http2", "charset", "system-proxy"], default-features = false}
-icalendar = { version = "0.17.13", features = [ "chrono-tz", ] }
-chrono = "0.4.45"
+reqwest = { version = "0.13.5", features = ["json", "gzip", "brotli", "zstd", "deflate", "rustls", "http2", "charset", "system-proxy"], default-features = false}
+icalendar = { version = "0.17.18", features = [ "chrono-tz", ] }
+chrono = "0.4.46"
 chrono-tz = "0.10.4"
 loco-openapi = { version = "0.1", features = ["swagger", "redoc"] }
 
