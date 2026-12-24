@@ -37,8 +37,8 @@ workers:
 fallback:
   enable: false
 cache:
-  cache_in_mem_max_capacity: 33554432
   kind: "InMem"
+  max_capacity: 10000
 settings:
   tm_api_base: "http://localhost:4000"
   tm_api_key: "test_key"
