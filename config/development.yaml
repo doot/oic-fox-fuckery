@@ -39,8 +39,8 @@ workers:
 fallback:
   enable: true
 cache:
-  cache_in_mem_max_capacity: 33554432
   kind: "InMem"
+  max_capacity: 10000
 settings:
   tm_api_base: "https://app.ticketmaster.com"
   tm_api_key: "{{ get_env(name='TM_API_KEY') }}"
