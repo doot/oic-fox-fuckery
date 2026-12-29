@@ -1,11 +1,8 @@
+require_version: ">=2.5.0"
 inputs:
   devenv-base:
     url: github:doot/devenv-base
-    flake: true
-  nixpkgs:
-    follows: devenv-base/nixpkgs
-  git-hooks:
-    follows: devenv-base/git-hooks
+    flake: false
   crate2nix:
     url: github:nix-community/crate2nix
     inputs:
@@ -15,11 +12,6 @@ inputs:
     url: github:rrbutani/nix-mk-shell-bin
   nix2container:
     url: github:nlewo/nix2container
-    inputs:
-      nixpkgs:
-        follows: nixpkgs
-  rust-overlay:
-    url: github:oxalica/rust-overlay
     inputs:
       nixpkgs:
         follows: nixpkgs
