@@ -2,7 +2,6 @@ require_version: ">=2.5.0"
 inputs:
   devenv-base:
     url: github:doot/devenv-base
-    flake: false
   crate2nix:
     url: github:nix-community/crate2nix
     inputs:
